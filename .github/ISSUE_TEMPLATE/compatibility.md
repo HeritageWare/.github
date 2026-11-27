@@ -3,9 +3,9 @@ name: Compatibility report
 about: Record a reproducible difference against a historical reference
 ---
 
-## Reference environment
+## Compatibility target
 
-Provide the product release, platform, locale, code page, and configuration.
+Provide the public product target and any test conditions material to the behavior. Keep exact original builds, acquisition details, and local installations private.
 
 ## Reproduction
 

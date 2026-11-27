@@ -6,4 +6,4 @@ List commands, platforms, and results.
 
 ## Compatibility and provenance
 
-Record any reference profile, evidence class, fixture rights, and remaining unknowns.
+Record the public compatibility target, evidence class, fixture rights, and remaining unknowns. Keep exact reference builds and local installation details private.
