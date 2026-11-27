@@ -13,4 +13,4 @@ HeritageWare builds faithful, independent, open-source reimplementations of clas
 
 The Foundation is an independent community initiative. Product names identify historical compatibility targets. Their original vendors do not sponsor or endorse the projects.
 
-[Website](https://heritageware.github.io/heritageware.dev/) · [Charter and roadmap](https://github.com/heritageware/foundation) · [Compatibility evidence](https://github.com/heritageware/compatibility-suite)
+[Website](https://heritageware.dev/) · [Charter and roadmap](https://github.com/heritageware/foundation) · [Compatibility evidence](https://github.com/heritageware/compatibility-suite)
